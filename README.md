@@ -1,6 +1,6 @@
-### Opa, eu sou o Pablo Renan 👋
+### Opa, eu sou o Pablo :)
 
-Sou apaixonado por escrever código limpo e organizado. Estou sempre aprendendo e buscando melhorar, explorando novas tecnologias e aprimorando minhas habilidades.
+Sou fixado por escrever código limpo e organizado. Estou sempre aprendendo e buscando melhorar, explorando novas tecnologias e aprimorando minhas habilidades.
 
 [![Linkedin](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pablo-renan-nichterwistz-b498ab2a2/)
 
