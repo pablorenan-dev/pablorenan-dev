@@ -1,6 +1,6 @@
 ### Opa, eu sou o Pablo :)
 
-Sou fixado por escrever código limpo e organizado. Estou sempre aprendendo e buscando melhorar, explorando novas tecnologias e aprimorando minhas habilidades.
+Estudo Ciência da Computação na UNISC e crio sistemas web, apps e jogos · Node · React · PostgreSQL · Supabase · Aberto a oportunidades
 
 [![Linkedin](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pablo-renan-nichterwistz-b498ab2a2/)
 
