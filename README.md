@@ -42,6 +42,7 @@ const pablo = {
 
 - **[Simulador de AFND](https://github.com/pablorenan-dev/simulador-afnd)**: simula autômatos finitos não determinísticos passo a passo (trabalho de Computabilidade)
 - **[App de gestão financeira](https://github.com/pablorenan-dev/pesquisa-)**: app Android em Java com API REST e JWT (trabalho de Dispositivos Móveis)
+- **[Árvore da família](https://github.com/pablorenan-dev/arvore-familia)**: site com a árvore genealógica da minha família em 3D, com 7 gerações e câmera em primeira pessoa
 - **[MotoGest](https://github.com/pablorenan-dev/motogest)**: sistema de gestão para oficinas de motos, com estoque, vendas e clientes (Node, Express e PostgreSQL)
 </details>
 
