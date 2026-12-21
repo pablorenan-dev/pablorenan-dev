@@ -37,12 +37,12 @@ const pablo = {
 </p>
 
 <details>
-  <summary><b>📚 Projetos da faculdade</b></summary>
+  <summary><b>📚 Projetos</b></summary>
   <br />
 
 - **[Simulador de AFND](https://github.com/pablorenan-dev/simulador-afnd)**: simula autômatos finitos não determinísticos passo a passo (trabalho de Computabilidade)
 - **[App de gestão financeira](https://github.com/pablorenan-dev/pesquisa-)**: app Android em Java com API REST e JWT (trabalho de Dispositivos Móveis)
-- **[sfx.taskManager](https://github.com/pablorenan-dev/sfx.taskManager)**: gerenciador de tarefas com React e testes com Jest
+- **[MotoGest](https://github.com/pablorenan-dev/motogest)**: sistema de gestão para oficinas de motos, com estoque, vendas e clientes (Node, Express e PostgreSQL)
 </details>
 
 <!-- Cobrinha comendo o gráfico de contribuições.
